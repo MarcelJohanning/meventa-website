@@ -1,0 +1,69 @@
+/* MEVENTA Notebook · start page */
+.mnb-strip,.mnb { --mnb-accent:#2259d5; --mnb-ink:#111f39; color:var(--mnb-ink); letter-spacing:normal; }
+.mnb-strip { display:flex; background:#edf3ff; border-block:1px solid #dfe9fc; padding:11px 22px; justify-content:center; align-items:center; gap:10px; text-align:center; font-size:.94rem; line-height:1.35; }
+.mnb-strip b { font-weight:710; }
+.mnb-strip span:last-child { color:#184cc0; font-weight:650; }
+.mnb-strip:hover span:last-child { text-decoration:underline; text-underline-offset:.2em; }
+.mnb { background:linear-gradient(108deg,#f9fbff 12%,#eff5ff 94%); border-block:1px solid #e1e9f7; scroll-margin-top:135px; }
+.mnb :is(p,h2,h3,dl,dd) { margin:0; max-width:none; }
+.mnb :is(a,dd,h2,h3,p) { overflow-wrap:break-word; }
+.mnb-inner { max-width:var(--max,1180px); margin:auto; padding:clamp(46px,6vw,80px) 24px; display:grid; grid-template-columns: minmax(0,1.04fr) minmax(0,1fr); gap:clamp(32px,5vw,74px); align-items:center; }
+.mnb .mnb-brand { display:flex; gap:15px; align-items:center; font-size:clamp(1.05rem,1.6vw,1.25rem); color:#172944; font-weight:720; letter-spacing:-.03em; line-height:1.25; }
+.mnb-brand img { width:56px; height:56px; border-radius:23%; box-shadow:0 6px 16px #0f316219; }
+.mnb-brand small { display:block; font-size:.72rem; color:#2456bc; font-weight:720; text-transform:uppercase; letter-spacing:.13em; margin-bottom:4px; }
+.mnb h2 { font-size:clamp(2.15rem,4vw,3.55rem); margin:24px 0 17px; line-height:1.04; letter-spacing:-.05em; text-wrap:balance; color:var(--mnb-ink); }
+.mnb h2 span { color:var(--mnb-accent); }
+.mnb p { font-size:1.075rem; line-height:1.56; color:#40516c; }
+.mnb p+p { margin-top:.87rem; }
+.mnb .mnb-actions { margin:1.65rem 0 1.15rem; display:flex; flex-wrap:wrap; align-items:center; gap:12px 21px; }
+.mnb a { color:#1e50bf; font-weight:640; text-underline-offset:.19em; }
+.mnb a:hover { text-decoration:underline; }
+.mnb .mnb-try { color:white; background:var(--mnb-accent); border-radius:2rem; padding:.78rem 1.23rem; font-size:.98rem; letter-spacing:-.005em; }
+.mnb .mnb-try:hover { background:#143ea6; text-decoration:none; }
+.mnb .mnb-fund { font-size:.92rem; color:#536580; }
+.mnb .mnb-rates { background:white; padding:clamp(23px,2.4vw,34px); border-radius:24px; border:1px solid #dfe7f3; box-shadow:0 15px 48px #133e8710; }
+.mnb h3 { font-size:clamp(1.42rem,2.1vw,1.68rem); font-weight:725; line-height:1.17; letter-spacing:-.035em; color:var(--mnb-ink); }
+.mnb .mnb-rates p { font-size:.95rem; line-height:1.49; margin:.67rem 0 0; color:#495b78; }
+.mnb .mnb-rates p strong { color:#18315e; }
+.mnb .mnb-rates dl { margin:.72rem 0 1.1rem; }
+.mnb dl>div { display:grid; grid-template-columns:minmax(0,1fr) max-content; column-gap:12px; row-gap:3px; align-items:baseline; padding:.85rem 0; border-bottom:1px solid #e1e9f5; }
+.mnb dt { font-size:1.02rem; font-weight:675; letter-spacing:-.024em; }
+.mnb dd { font-size:.93rem; color:#485b78; line-height:1.4; }
+.mnb .mnb-price { font-size:1.18rem; font-variant-numeric:tabular-nums; font-weight:730; letter-spacing:-.025em; color:#142846; white-space:nowrap; grid-row:1/3; grid-column:2; text-align:right; align-self:center; }
+.mnb-price small { display:block; color:#506381; font-size:.84rem; font-weight:500; letter-spacing:0; }
+.mnb .mnb-rates .mnb-intro { color:#304d7d; background:#f0f5ff; padding:14px 16px; border-radius:13px; font-size:.925rem; }
+.mnb .mnb-intro strong { display:block; margin-bottom:.2em; }
+.mnb a:focus-visible, .mnb-strip:focus-visible { outline:3px solid #1b53d7; outline-offset:3px; }
+.mnb-strip:focus-visible { outline-offset:-3px; }
+@media(max-width:980px) {
+  .mnb { scroll-margin-top:0; }
+  .mnb-inner { gap:28px; grid-template-columns:minmax(0,1fr) minmax(0,1.12fr); }
+  .mnb .mnb-rates { padding:22px; }
+}
+@media(max-width:840px) {
+  .mnb-inner { grid-template-columns:minmax(0,1fr); max-width:660px; }
+  .mnb h2 { font-size:clamp(2.17rem,7.6vw,3rem); max-width:17ch; }
+  .mnb-strip { flex-wrap:wrap; gap:3px 8px; padding:10px 16px; }
+  .mnb-strip span:first-of-type { display:none; }
+}
+@media(max-width:520px) {
+  .mnb-inner { padding:37px 17px 40px; }
+  .mnb p { font-size:1.015rem; }
+  .mnb .mnb-actions { gap:10px 15px; margin-top:1.27rem; font-size:.945rem; }
+  .mnb .mnb-try { padding:.76rem 1.08rem; }
+  .mnb .mnb-rates { padding:19px 17px; border-radius:19px; }
+  .mnb .mnb-price { font-size:1.12rem; }
+  .mnb dl>div { column-gap:9px; }
+  .mnb dd { font-size:.89rem; }
+  .mnb .mnb-rates .mnb-intro { padding:.84rem; }
+  .mnb-strip { font-size:.865rem; }
+}
+@media(max-width:355px) {
+  .mnb dl>div { display:block; }
+  .mnb .mnb-price { text-align:left; margin:.3em 0; }
+  .mnb-price small { display:inline; margin-inline-start:.35em; }
+}
+.mnb h2 span { display:block; }
+.mnb .mnb-rates { scroll-margin-block-start:135px; }
+@media(min-width:1290px) { .mnb,.mnb .mnb-rates { scroll-margin-block-start:86px; } }
+@media(max-width:980px) { .mnb .mnb-rates { scroll-margin-block-start:10px; } }
