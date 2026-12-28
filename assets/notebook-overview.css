@@ -275,3 +275,38 @@
   .np .nb7-full {width:100%; box-shadow:none;}
   .np .nb7-find {display:none;}
 }
+
+/* Public TestFlight invitation. Both the QR and the buttons open Apple directly. */
+.np .nb-download .np-icon { width:1.2rem; height:1.2rem; }
+.np .nb-install { background:#f2f6fd; }
+.np .nb-setup,.np .nb-research { display:grid; align-items:center; gap:clamp(2rem,6vw,5rem); padding-block:clamp(2.6rem,5vw,4.6rem); }
+.np .nb-setup { grid-template-columns:minmax(0,1.8fr) minmax(17rem,1fr); }
+.nb-setup h2,.nb-research h2 { margin:0; font-size:clamp(2rem,3.55vw,2.88rem); }
+.nb-setup .eyebrow,.nb-research .eyebrow { margin:0 0 .85rem; }
+.nb-setup ol { margin:1.65rem 0 0; padding:0; list-style:decimal; color:var(--np-text); font-size:clamp(1rem,1.3vw,1.12rem); line-height:1.55; }
+.nb-setup li { padding-left:.4rem; margin-left:1.35rem; }
+.nb-setup li::marker { color:#1e50bf; font-weight:740; }
+.nb-setup li+li { margin-top:.7rem; }
+.nb-setup .np-actions { margin-top:1.55rem; }
+.nb-setup .np-fine { margin:1.15rem 0 0; font-size:.94rem; color:#465977; }
+.nb-setup .np-legal { display:inline-block; font-size:inherit; }
+.nb-qr { margin:0; text-align:center; justify-self:center; color:#243b60; }
+.nb-qr a { display:block; width:225px; max-width:100%; margin:auto; border-radius:1.15rem; background:#fff; box-shadow:0 8px 26px #152b5711,0 0 0 1px #172e550f; }
+.nb-qr img { width:100%; height:auto; border-radius:inherit; display:block; image-rendering:pixelated; }
+.nb-qr figcaption { margin-top:1.15rem; font-size:1rem; line-height:1.45; font-weight:620; }
+.nb-install a:focus-visible,.np-hero .np-actions a:focus-visible { outline:3px solid currentColor; outline-offset:4px; }
+.nb-install a:focus-visible { outline-color:var(--np-blue); }
+.np .nb-research { grid-template-columns:1fr 1fr; }
+.nb-research>p { font-size:clamp(1.05rem,1.35vw,1.16rem); color:var(--np-text); margin:0; }
+@media (max-width:760px) {
+  .np .nb-setup,.np .nb-research { grid-template-columns:minmax(0,1fr); }
+  .np .nb-research { gap:1.15rem; }
+  .nb-qr a { width:180px; }
+}
+@media (max-width:480px) {
+  .nb-setup .np-actions a,.np-lead .np-actions a { width:100%; }
+}
+@media print {
+  .np .nb-install { break-inside:avoid; background:white; }
+  .nb-qr a { box-shadow:none; }
+}

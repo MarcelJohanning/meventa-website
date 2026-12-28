@@ -10,7 +10,7 @@
   <link rel="alternate" hreflang="en" href="en/sideprojects.html" />
   <link rel="stylesheet" href="assets/site.css" />
   <link rel="stylesheet" href="assets/sideprojects.css" />
-  <link rel="stylesheet" href="assets/notebook-overview.css?v=7" />
+  <link rel="stylesheet" href="assets/notebook-overview.css?v=8" />
   <link rel="icon" href="assets/notebook-icon.png" type="image/png" />
 </head>
 <body class="sp">
@@ -33,7 +33,7 @@
       <span class="lang-switch" aria-label="Sprache"><a class="active" href="sideprojects.html" lang="de">DE</a><a href="en/sideprojects.html" lang="en">EN</a></span>
     </nav>
   </header>
-  <main id="content" class="np" data-notebook-release="7" data-nb-view="screens">
+  <main id="content" class="np" data-notebook-release="8" data-nb-view="screens">
     <aside class="np-purpose" aria-label="Warum Sideprojects?"><p>Mit den Einnahmen aus unseren <strong>Sideprojects</strong> wollen wir die Entwicklung von <a href="evia.html">EVIA</a> mitfinanzieren.</p></aside>
     <section class="sp-hero np-hero" aria-labelledby="project-title">
       <div class="section-pad np-intro">
@@ -42,10 +42,10 @@
           <h1 id="project-title">Dein Tag <span>auf einen Blick.</span></h1>
           <p>Um elf triffst du einen Kunden. Bis Freitag braucht er ein Angebot für zwei Holzarten. Du verknüpfst die Gesprächsnotiz und die Aufgabe mit dem Termin. Wenn du das Angebot schreibst, siehst du gleich, was ihr zur Montage vereinbart habt.</p>
           <div class="np-actions">
-            <a class="np-primary" href="#day-plan">Aufnahmen ansehen</a>
-            <a class="np-secondary" href="mailto:contact@meventa.io?subject=MEVENTA%20Notebook%20%E2%80%93%20Anfrage%20zur%20TestFlight-Beta&amp;body=Hallo%20Marcel%2C%0D%0A%0D%0Aich%20m%C3%B6chte%20MEVENTA%20Notebook%20auf%20meinem%20iPhone%20testen.%20Bitte%20sende%20mir%20eine%20Einladung%2C%20sobald%20ein%20Platz%20frei%20ist.%0D%0A">Beta anfragen</a>
+            <a class="np-primary nb-download" href="https://testflight.apple.com/join/zMJtRh2t"><svg class="np-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v12m-5-5 5 5 5-5M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg>Beta herunterladen</a>
+            <a class="np-secondary" href="#beta">Anleitung &amp; QR-Code</a>
           </div>
-          <p class="np-info"><span class="nb-terms"><span>Die TestFlight-Beta ist kostenlos.</span> <a href="#preise">Preise und 14 Tage Probeabo mit Notebook Plus</a></span>Für iPhone · Deutsch und Englisch · <a href="notebook-datenschutz.html">Datenschutz</a></p>
+          <p class="np-info"><span class="nb-terms"><span>Kostenlose TestFlight-Beta · <a href="#day-plan">Screenshots</a></span> <a href="#preise">Preise und 14 Tage Probeabo mit Notebook Plus</a></span>Für iPhone · Deutsch und Englisch · <a href="notebook-datenschutz.html">Datenschutz</a></p>
         </div>
         <section id="day-plan" class="nb7-photos" aria-labelledby="nb7-title">
           <h2 id="nb7-title">Notebook im iPhone-Simulator</h2>
@@ -56,6 +56,25 @@
           </fieldset>
           <p>Beispieldaten · Bild zum Vergrößern antippen</p>
         </section>
+      </div>
+    </section>
+    <section id="beta" class="nb-install" aria-labelledby="join-title">
+      <div class="section-pad nb-setup">
+        <div>
+          <p class="eyebrow">Kostenlose Beta · TestFlight</p>
+          <h2 id="join-title">Notebook auf dem iPhone installieren</h2>
+          <ol>
+            <li>Lade Apples kostenlose App <a href="https://apps.apple.com/de/app/testflight/id899247664">TestFlight</a> aus dem App Store.</li>
+            <li>Tippe auf dem iPhone auf „Beta herunterladen“ oder scanne den QR-Code.</li>
+            <li>Nimm die Einladung in TestFlight an und tippe auf „Installieren“.</li>
+          </ol>
+          <div class="np-actions"><a class="np-primary nb-download" href="https://testflight.apple.com/join/zMJtRh2t"><svg class="np-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 3v12m-5-5 5 5 5-5M4 16v3a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-3"/></svg>Beta herunterladen</a></div>
+          <p class="np-fine">Die Beta ist kostenlos und endet ohne Abo. <a class="np-legal" href="notebook-datenschutz.html#testflight">Welche Daten erfasst TestFlight?</a></p>
+        </div>
+        <figure class="nb-qr">
+          <a href="https://testflight.apple.com/join/zMJtRh2t"><img src="assets/notebook-testflight-qr.png" alt="MEVENTA Notebook in TestFlight öffnen" width="225" height="225" /></a>
+          <figcaption>Mit der iPhone-Kamera scannen</figcaption>
+        </figure>
       </div>
     </section>
     <section class="section-pad np-features nd-hours" id="features" aria-labelledby="np-feature-title">
@@ -133,20 +152,12 @@
         </div>
       </div>
     </section>
-    <section class="section-pad np-beta np-split" aria-labelledby="join-title" id="beta">
+    <section class="section-pad nb-research" aria-labelledby="nb-research-title">
       <div>
-        <p class="eyebrow">Persönliche Einladung</p>
-        <h2 id="join-title">Notebook testen</h2>
-        <p>Während der gesamten Betaphase testest du Notebook kostenlos. Fordere eine Einladung per E-Mail an. Sobald ein Platz frei ist, erhältst du einen Link von Apple. Öffne ihn auf deinem iPhone mit <a href="https://apps.apple.com/de/app/testflight/id899247664">TestFlight</a>.</p>
-        <div class="np-actions"><a class="np-primary" href="mailto:contact@meventa.io?subject=MEVENTA%20Notebook%20%E2%80%93%20Anfrage%20zur%20TestFlight-Beta&amp;body=Hallo%20Marcel%2C%0D%0A%0D%0Aich%20m%C3%B6chte%20MEVENTA%20Notebook%20auf%20meinem%20iPhone%20testen.%20Bitte%20sende%20mir%20eine%20Einladung%2C%20sobald%20ein%20Platz%20frei%20ist.%0D%0A"><svg class="np-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="2.5" y="4.5" width="19" height="15" rx="3"/><path d="m3.5 6 8.5 7 8.5-7"/></svg>Beta anfragen</a><a class="np-mail" href="mailto:contact@meventa.io?subject=MEVENTA%20Notebook%20%E2%80%93%20Anfrage%20zur%20TestFlight-Beta&amp;body=Hallo%20Marcel%2C%0D%0A%0D%0Aich%20m%C3%B6chte%20MEVENTA%20Notebook%20auf%20meinem%20iPhone%20testen.%20Bitte%20sende%20mir%20eine%20Einladung%2C%20sobald%20ein%20Platz%20frei%20ist.%0D%0A">contact@meventa.io</a></div>
-        <p class="np-fine">Die Beta endet ohne Kosten. Das 14-tägige Probeabo beginnt erst, wenn du es später in der App-Store-Version bei Apple bestätigst und dafür berechtigt bist.</p>
-        <a class="np-legal" href="notebook-datenschutz.html#testflight">Welche Daten erfasst TestFlight?</a>
-      </div>
-      <div class="np-plus">
         <p class="eyebrow">Sideprojects</p>
-        <h2>Wie Notebook die Forschung unterstützt</h2>
-        <p>Mit den Einnahmen aus Einmalkäufen und Jahresabos von Notebook wollen wir die Entwicklung unseres KI-Forschungsprojekts <a href="evia.html">EVIA</a> mitfinanzieren.</p>
+        <h2 id="nb-research-title">Wie Notebook die Forschung unterstützt</h2>
       </div>
+      <p>Mit den Einnahmen aus Einmalkäufen und Jahresabos von Notebook wollen wir die Entwicklung unseres KI-Forschungsprojekts <a href="evia.html">EVIA</a> mitfinanzieren.</p>
     </section>
   </main>
   <footer class="site-footer">
